@@ -3,7 +3,7 @@ public class Product {
     private String name;
     private String category;
     private double price;
-    private static int idGenerator = 1;
+    private int idGenerator = 1;
 
     public Product() {
         this.id = idGenerator++;
